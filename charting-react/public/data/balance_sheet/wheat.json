@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-25T12:59:55",
-  "sourceFile": "data\\raw\\balance_sheet\\Wheat_Data_Table_20261125.xlsx",
-  "rowCount": 11644,
+  "generatedAt": "2026-12-24T07:21:47",
+  "sourceFile": "data\\raw\\balance_sheet\\Wheat_Data_Table_20261223.xlsx",
+  "rowCount": 11678,
   "commodity": "Wheat",
   "months": [
     "Oct",
@@ -114,7 +114,8 @@
     "2023-11-27",
     "2024-11-26",
     "2025/11/26",
-    "2026/11/25"
+    "2026/11/25",
+    "2026/12/23"
   ],
   "rows": [
     {
@@ -20785,7 +20786,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "imports",
-      "value": 245721.0
+      "value": 245799.0
     },
     {
       "view": "Wheat",
@@ -20795,7 +20796,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "processedLocalMarket",
-      "value": 310582.0
+      "value": 310773.0
     },
     {
       "view": "Wheat",
@@ -20815,7 +20816,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "totalDemand",
-      "value": 321764.0
+      "value": 321888.0
     },
     {
       "view": "Wheat",
@@ -20825,7 +20826,67 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "endingStocks",
-      "value": 1068130.0
+      "value": 1065814.0
+    },
+    {
+      "view": "Wheat",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 2,
+      "metric": "producerDeliveries",
+      "value": 634063.0
+    },
+    {
+      "view": "Wheat",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 2,
+      "metric": "imports",
+      "value": 170992.0
+    },
+    {
+      "view": "Wheat",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 2,
+      "metric": "processedLocalMarket",
+      "value": 301613.0
+    },
+    {
+      "view": "Wheat",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 2,
+      "metric": "exports",
+      "value": 10672.0
+    },
+    {
+      "view": "Wheat",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 2,
+      "metric": "totalDemand",
+      "value": 312933.0
+    },
+    {
+      "view": "Wheat",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 2,
+      "metric": "endingStocks",
+      "value": 1560859.0
     }
   ]
 }

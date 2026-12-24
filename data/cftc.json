@@ -1,5 +1,5 @@
 {
-  "generatedFrom": "data\\raw\\cftc\\Disaggregated_-_Combined_20261209.csv",
+  "generatedFrom": "data\\raw\\cftc\\Disaggregated_-_Combined_20261224.csv",
   "carriedForwardMarkets": [],
   "markets": [
     {
@@ -61,84 +61,84 @@
   ],
   "latest": {
     "Corn": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 217964.0,
-      "managedMoneyShort": 326334.0,
-      "managedMoneySpread": 349287.0,
-      "managedMoneyNet": -108370.0,
-      "openInterest": 2231256.0,
-      "netPercentile": 18.1
+      "managedMoneyLong": 189703.0,
+      "managedMoneyShort": 417515.0,
+      "managedMoneySpread": 385929.0,
+      "managedMoneyNet": -227812.0,
+      "openInterest": 2349930.0,
+      "netPercentile": 4.0
     },
     "Feeder Cattle": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 17174.0,
-      "managedMoneyShort": 9618.0,
-      "managedMoneySpread": 13263.0,
-      "managedMoneyNet": 7556.0,
-      "openInterest": 84277.0,
-      "netPercentile": 60.3
+      "managedMoneyLong": 12857.0,
+      "managedMoneyShort": 8445.0,
+      "managedMoneySpread": 15841.0,
+      "managedMoneyNet": 4412.0,
+      "openInterest": 91233.0,
+      "netPercentile": 44.3
     },
     "Lean Hogs": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 78848.0,
-      "managedMoneyShort": 127711.0,
-      "managedMoneySpread": 84921.0,
-      "managedMoneyNet": -48863.0,
-      "openInterest": 482109.0,
-      "netPercentile": 0.4
+      "managedMoneyLong": 72331.0,
+      "managedMoneyShort": 115334.0,
+      "managedMoneySpread": 83125.0,
+      "managedMoneyNet": -43003.0,
+      "openInterest": 433249.0,
+      "netPercentile": 0.8
     },
     "Live Cattle": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 68443.0,
-      "managedMoneyShort": 22460.0,
-      "managedMoneySpread": 62698.0,
-      "managedMoneyNet": 45983.0,
-      "openInterest": 414469.0,
-      "netPercentile": 39.9
+      "managedMoneyLong": 65136.0,
+      "managedMoneyShort": 29657.0,
+      "managedMoneySpread": 60733.0,
+      "managedMoneyNet": 35479.0,
+      "openInterest": 397398.0,
+      "netPercentile": 28.4
     },
     "Soybean Meal": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 167937.0,
-      "managedMoneyShort": 17196.0,
-      "managedMoneySpread": 96363.0,
-      "managedMoneyNet": 150741.0,
-      "openInterest": 658329.0,
-      "netPercentile": 98.7
+      "managedMoneyLong": 144780.0,
+      "managedMoneyShort": 18319.0,
+      "managedMoneySpread": 80646.0,
+      "managedMoneyNet": 126461.0,
+      "openInterest": 611522.0,
+      "netPercentile": 96.9
     },
     "Soybean Oil": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 80704.0,
-      "managedMoneyShort": 84872.0,
-      "managedMoneySpread": 98920.0,
-      "managedMoneyNet": -4168.0,
-      "openInterest": 644144.0,
-      "netPercentile": 31.2
+      "managedMoneyLong": 82840.0,
+      "managedMoneyShort": 86343.0,
+      "managedMoneySpread": 106035.0,
+      "managedMoneyNet": -3503.0,
+      "openInterest": 665664.0,
+      "netPercentile": 32.0
     },
     "Soybeans": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 161302.0,
-      "managedMoneyShort": 33900.0,
-      "managedMoneySpread": 175750.0,
-      "managedMoneyNet": 127402.0,
-      "openInterest": 1186724.0,
-      "netPercentile": 74.5
+      "managedMoneyLong": 156426.0,
+      "managedMoneyShort": 34181.0,
+      "managedMoneySpread": 167397.0,
+      "managedMoneyNet": 122245.0,
+      "openInterest": 1189606.0,
+      "netPercentile": 71.9
     },
     "Wheat": {
-      "date": "2026-12-01",
+      "date": "2026-12-21",
       "marketingYear": "26/27",
-      "managedMoneyLong": 91174.0,
-      "managedMoneyShort": 176177.0,
-      "managedMoneySpread": 117708.0,
-      "managedMoneyNet": -85003.0,
-      "openInterest": 552292.0,
-      "netPercentile": 20.5
+      "managedMoneyLong": 103468.0,
+      "managedMoneyShort": 185344.0,
+      "managedMoneySpread": 156891.0,
+      "managedMoneyNet": -81876.0,
+      "openInterest": 641099.0,
+      "netPercentile": 23.6
     }
   },
   "rows": [
@@ -11902,6 +11902,50 @@
       "openInterest": 2231256.0
     },
     {
+      "commodity": "Corn",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 202479.0,
+      "managedMoneyShort": 329720.0,
+      "managedMoneySpread": 362939.0,
+      "managedMoneyNet": -127241.0,
+      "openInterest": 2233534.0
+    },
+    {
+      "commodity": "Corn",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 194501.0,
+      "managedMoneyShort": 358197.0,
+      "managedMoneySpread": 391424.0,
+      "managedMoneyNet": -163696.0,
+      "openInterest": 2305298.0
+    },
+    {
+      "commodity": "Corn",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 188167.0,
+      "managedMoneyShort": 391303.0,
+      "managedMoneySpread": 395422.0,
+      "managedMoneyNet": -203136.0,
+      "openInterest": 2331259.0
+    },
+    {
+      "commodity": "Corn",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 189703.0,
+      "managedMoneyShort": 417515.0,
+      "managedMoneySpread": 385929.0,
+      "managedMoneyNet": -227812.0,
+      "openInterest": 2349930.0
+    },
+    {
       "commodity": "Feeder Cattle",
       "date": "2006-06-13",
       "seasonalDate": "2001-06-13",
@@ -23659,6 +23703,50 @@
       "managedMoneySpread": 13263.0,
       "managedMoneyNet": 7556.0,
       "openInterest": 84277.0
+    },
+    {
+      "commodity": "Feeder Cattle",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 15546.0,
+      "managedMoneyShort": 11877.0,
+      "managedMoneySpread": 13436.0,
+      "managedMoneyNet": 3669.0,
+      "openInterest": 89721.0
+    },
+    {
+      "commodity": "Feeder Cattle",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 15214.0,
+      "managedMoneyShort": 10753.0,
+      "managedMoneySpread": 14677.0,
+      "managedMoneyNet": 4461.0,
+      "openInterest": 92288.0
+    },
+    {
+      "commodity": "Feeder Cattle",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 13897.0,
+      "managedMoneyShort": 10400.0,
+      "managedMoneySpread": 14987.0,
+      "managedMoneyNet": 3497.0,
+      "openInterest": 94247.0
+    },
+    {
+      "commodity": "Feeder Cattle",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 12857.0,
+      "managedMoneyShort": 8445.0,
+      "managedMoneySpread": 15841.0,
+      "managedMoneyNet": 4412.0,
+      "openInterest": 91233.0
     },
     {
       "commodity": "Lean Hogs",
@@ -35420,6 +35508,50 @@
       "openInterest": 482109.0
     },
     {
+      "commodity": "Lean Hogs",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 72245.0,
+      "managedMoneyShort": 121525.0,
+      "managedMoneySpread": 84151.0,
+      "managedMoneyNet": -49280.0,
+      "openInterest": 470799.0
+    },
+    {
+      "commodity": "Lean Hogs",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 70608.0,
+      "managedMoneyShort": 112947.0,
+      "managedMoneySpread": 79655.0,
+      "managedMoneyNet": -42339.0,
+      "openInterest": 469705.0
+    },
+    {
+      "commodity": "Lean Hogs",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 69498.0,
+      "managedMoneyShort": 113971.0,
+      "managedMoneySpread": 81368.0,
+      "managedMoneyNet": -44473.0,
+      "openInterest": 442726.0
+    },
+    {
+      "commodity": "Lean Hogs",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 72331.0,
+      "managedMoneyShort": 115334.0,
+      "managedMoneySpread": 83125.0,
+      "managedMoneyNet": -43003.0,
+      "openInterest": 433249.0
+    },
+    {
       "commodity": "Live Cattle",
       "date": "2006-06-13",
       "seasonalDate": "2001-06-13",
@@ -47177,6 +47309,50 @@
       "managedMoneySpread": 62698.0,
       "managedMoneyNet": 45983.0,
       "openInterest": 414469.0
+    },
+    {
+      "commodity": "Live Cattle",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 64620.0,
+      "managedMoneyShort": 27918.0,
+      "managedMoneySpread": 61158.0,
+      "managedMoneyNet": 36702.0,
+      "openInterest": 396811.0
+    },
+    {
+      "commodity": "Live Cattle",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 67548.0,
+      "managedMoneyShort": 28630.0,
+      "managedMoneySpread": 62678.0,
+      "managedMoneyNet": 38918.0,
+      "openInterest": 403401.0
+    },
+    {
+      "commodity": "Live Cattle",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 65716.0,
+      "managedMoneyShort": 30775.0,
+      "managedMoneySpread": 63101.0,
+      "managedMoneyNet": 34941.0,
+      "openInterest": 410996.0
+    },
+    {
+      "commodity": "Live Cattle",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 65136.0,
+      "managedMoneyShort": 29657.0,
+      "managedMoneySpread": 60733.0,
+      "managedMoneyNet": 35479.0,
+      "openInterest": 397398.0
     },
     {
       "commodity": "Soybean Meal",
@@ -58938,6 +59114,50 @@
       "openInterest": 658329.0
     },
     {
+      "commodity": "Soybean Meal",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 167230.0,
+      "managedMoneyShort": 17147.0,
+      "managedMoneySpread": 72435.0,
+      "managedMoneyNet": 150083.0,
+      "openInterest": 648778.0
+    },
+    {
+      "commodity": "Soybean Meal",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 156713.0,
+      "managedMoneyShort": 14941.0,
+      "managedMoneySpread": 79176.0,
+      "managedMoneyNet": 141772.0,
+      "openInterest": 644374.0
+    },
+    {
+      "commodity": "Soybean Meal",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 146539.0,
+      "managedMoneyShort": 20351.0,
+      "managedMoneySpread": 82767.0,
+      "managedMoneyNet": 126188.0,
+      "openInterest": 638993.0
+    },
+    {
+      "commodity": "Soybean Meal",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 144780.0,
+      "managedMoneyShort": 18319.0,
+      "managedMoneySpread": 80646.0,
+      "managedMoneyNet": 126461.0,
+      "openInterest": 611522.0
+    },
+    {
       "commodity": "Soybean Oil",
       "date": "2006-06-13",
       "seasonalDate": "2001-06-13",
@@ -70695,6 +70915,50 @@
       "managedMoneySpread": 98920.0,
       "managedMoneyNet": -4168.0,
       "openInterest": 644144.0
+    },
+    {
+      "commodity": "Soybean Oil",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 85097.0,
+      "managedMoneyShort": 85869.0,
+      "managedMoneySpread": 102704.0,
+      "managedMoneyNet": -772.0,
+      "openInterest": 669286.0
+    },
+    {
+      "commodity": "Soybean Oil",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 88499.0,
+      "managedMoneyShort": 89846.0,
+      "managedMoneySpread": 105398.0,
+      "managedMoneyNet": -1347.0,
+      "openInterest": 673684.0
+    },
+    {
+      "commodity": "Soybean Oil",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 84959.0,
+      "managedMoneyShort": 89957.0,
+      "managedMoneySpread": 114538.0,
+      "managedMoneyNet": -4998.0,
+      "openInterest": 681540.0
+    },
+    {
+      "commodity": "Soybean Oil",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 82840.0,
+      "managedMoneyShort": 86343.0,
+      "managedMoneySpread": 106035.0,
+      "managedMoneyNet": -3503.0,
+      "openInterest": 665664.0
     },
     {
       "commodity": "Soybeans",
@@ -82456,6 +82720,50 @@
       "openInterest": 1186724.0
     },
     {
+      "commodity": "Soybeans",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 154017.0,
+      "managedMoneyShort": 36656.0,
+      "managedMoneySpread": 167347.0,
+      "managedMoneyNet": 117361.0,
+      "openInterest": 1174205.0
+    },
+    {
+      "commodity": "Soybeans",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 158080.0,
+      "managedMoneyShort": 33265.0,
+      "managedMoneySpread": 182167.0,
+      "managedMoneyNet": 124815.0,
+      "openInterest": 1206841.0
+    },
+    {
+      "commodity": "Soybeans",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 155219.0,
+      "managedMoneyShort": 42299.0,
+      "managedMoneySpread": 166536.0,
+      "managedMoneyNet": 112920.0,
+      "openInterest": 1182453.0
+    },
+    {
+      "commodity": "Soybeans",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 156426.0,
+      "managedMoneyShort": 34181.0,
+      "managedMoneySpread": 167397.0,
+      "managedMoneyNet": 122245.0,
+      "openInterest": 1189606.0
+    },
+    {
       "commodity": "Wheat",
       "date": "2013-12-17",
       "seasonalDate": "2000-12-17",
@@ -89901,6 +90209,50 @@
       "managedMoneySpread": 117708.0,
       "managedMoneyNet": -85003.0,
       "openInterest": 552292.0
+    },
+    {
+      "commodity": "Wheat",
+      "date": "2026-12-08",
+      "seasonalDate": "2000-12-08",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 97557.0,
+      "managedMoneyShort": 176802.0,
+      "managedMoneySpread": 136184.0,
+      "managedMoneyNet": -79245.0,
+      "openInterest": 581560.0
+    },
+    {
+      "commodity": "Wheat",
+      "date": "2026-12-14",
+      "seasonalDate": "2000-12-14",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 108430.0,
+      "managedMoneyShort": 187860.0,
+      "managedMoneySpread": 141227.0,
+      "managedMoneyNet": -79430.0,
+      "openInterest": 615764.0
+    },
+    {
+      "commodity": "Wheat",
+      "date": "2026-12-16",
+      "seasonalDate": "2000-12-16",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 105314.0,
+      "managedMoneyShort": 191477.0,
+      "managedMoneySpread": 152364.0,
+      "managedMoneyNet": -86163.0,
+      "openInterest": 638858.0
+    },
+    {
+      "commodity": "Wheat",
+      "date": "2026-12-21",
+      "seasonalDate": "2000-12-21",
+      "marketingYear": "26/27",
+      "managedMoneyLong": 103468.0,
+      "managedMoneyShort": 185344.0,
+      "managedMoneySpread": 156891.0,
+      "managedMoneyNet": -81876.0,
+      "openInterest": 641099.0
     }
   ]
 }

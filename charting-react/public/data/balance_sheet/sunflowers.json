@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-25T12:59:55",
-  "sourceFile": "data\\raw\\balance_sheet\\Sunflower_Data_Table_20261125.xlsx",
-  "rowCount": 3116,
+  "generatedAt": "2026-12-24T07:21:48",
+  "sourceFile": "data\\raw\\balance_sheet\\Sunflower_Data_Table_20261223.xlsx",
+  "rowCount": 3135,
   "commodity": "Sunflowers",
   "months": [
     "Mar",
@@ -162,8 +162,8 @@
     "2023-04-26",
     "2024-04-25",
     "2025-04-25",
-    "2026/04/24",
-    "2026/11/25"
+    "2026-12-23",
+    "2026/04/24"
   ],
   "rows": [
     {
@@ -23614,7 +23614,7 @@
       "calendarYear": 2026,
       "monthOrder": 7,
       "metric": "endingStocks",
-      "value": 326257.0
+      "value": 326166.0
     },
     {
       "view": "Sunflowers",
@@ -23704,7 +23704,7 @@
       "calendarYear": 2026,
       "monthOrder": 7,
       "metric": "netDispatchesReceipts",
-      "value": 57.0
+      "value": 148.0
     },
     {
       "view": "Sunflowers",
@@ -23764,7 +23764,7 @@
       "calendarYear": 2026,
       "monthOrder": 8,
       "metric": "processedLocalMarket",
-      "value": 86844.0
+      "value": 86852.0
     },
     {
       "view": "Sunflowers",
@@ -23784,7 +23784,7 @@
       "calendarYear": 2026,
       "monthOrder": 8,
       "metric": "totalDemand",
-      "value": 88710.0
+      "value": 88718.0
     },
     {
       "view": "Sunflowers",
@@ -23794,7 +23794,7 @@
       "calendarYear": 2026,
       "monthOrder": 8,
       "metric": "endingStocks",
-      "value": 244714.0
+      "value": 244806.0
     },
     {
       "view": "Sunflowers",
@@ -23804,7 +23804,7 @@
       "calendarYear": 2026,
       "monthOrder": 8,
       "metric": "openingStock",
-      "value": 326257.0
+      "value": 326166.0
     },
     {
       "view": "Sunflowers",
@@ -23824,7 +23824,7 @@
       "calendarYear": 2026,
       "monthOrder": 8,
       "metric": "animalFeedLocal",
-      "value": 398.0
+      "value": 406.0
     },
     {
       "view": "Sunflowers",
@@ -23854,7 +23854,7 @@
       "calendarYear": 2026,
       "monthOrder": 8,
       "metric": "animalFeedCommercial",
-      "value": 398.0
+      "value": 406.0
     },
     {
       "view": "Sunflowers",
@@ -23884,7 +23884,7 @@
       "calendarYear": 2026,
       "monthOrder": 8,
       "metric": "netDispatchesReceipts",
-      "value": 29.0
+      "value": -162.0
     },
     {
       "view": "Sunflowers",
@@ -23905,6 +23905,186 @@
       "monthOrder": 8,
       "metric": "productExportAfricanCountries",
       "value": 1567.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "producerDeliveries",
+      "value": 485.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "imports",
+      "value": 24.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "processedLocalMarket",
+      "value": 67196.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "exports",
+      "value": 1594.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "totalDemand",
+      "value": 68940.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "endingStocks",
+      "value": 174772.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "openingStock",
+      "value": 244806.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "humanConsumptionLocal",
+      "value": 272.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "animalFeedLocal",
+      "value": 426.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "oilAndOilcakeLocal",
+      "value": 66498.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "humanConsumptionCommercial",
+      "value": 272.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "animalFeedCommercial",
+      "value": 426.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "oilAndOilcakeCommercial",
+      "value": 68070.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "seedForPlanting",
+      "value": 150.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "netDispatchesReceipts",
+      "value": 180.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "surplusDeficit",
+      "value": 1423.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "rsaExportBorderPosts",
+      "value": 22.0
+    },
+    {
+      "view": "Sunflowers",
+      "marketingYear": "2026/27",
+      "status": "Active",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 9,
+      "metric": "productExportAfricanCountries",
+      "value": 1572.0
     }
   ]
 }

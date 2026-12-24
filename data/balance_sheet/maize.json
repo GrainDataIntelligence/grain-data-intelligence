@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-25T12:59:56",
-  "sourceFile": "data\\raw\\balance_sheet\\SD_Maize-per-month_20261125.xlsx",
-  "rowCount": 24804,
+  "generatedAt": "2026-12-24T07:21:51",
+  "sourceFile": "data\\raw\\balance_sheet\\SD_Maize-per-month_20261223-1.xlsx",
+  "rowCount": 24882,
   "commodity": "Maize",
   "months": [
     "May",
@@ -185,7 +185,7 @@
     "2026/27"
   ],
   "publicationDates": [
-    "2026-11-25"
+    "2026-12-23"
   ],
   "rows": [
     {
@@ -243716,7 +243716,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "processedLocalMarket",
-      "value": 456055.0
+      "value": 456160.0
     },
     {
       "view": "Total Maize",
@@ -243726,7 +243726,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "processedLocalMarket",
-      "value": 929333.0
+      "value": 929438.0
     },
     {
       "view": "White Maize",
@@ -243736,7 +243736,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "human",
-      "value": 375398.0
+      "value": 376556.0
     },
     {
       "view": "Yellow Maize",
@@ -243756,7 +243756,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "human",
-      "value": 432737.0
+      "value": 433895.0
     },
     {
       "view": "White Maize",
@@ -243766,7 +243766,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "animal",
-      "value": 97405.0
+      "value": 96247.0
     },
     {
       "view": "Yellow Maize",
@@ -243776,7 +243776,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "animal",
-      "value": 397286.0
+      "value": 397391.0
     },
     {
       "view": "Total Maize",
@@ -243786,7 +243786,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "animal",
-      "value": 494691.0
+      "value": 493638.0
     },
     {
       "view": "White Maize",
@@ -243926,7 +243926,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "netDispatchesReceipts",
-      "value": 2303.0
+      "value": 2198.0
     },
     {
       "view": "Total Maize",
@@ -243936,7 +243936,7 @@
       "calendarYear": 2026,
       "monthOrder": 1,
       "metric": "netDispatchesReceipts",
-      "value": 1995.0
+      "value": 1890.0
     },
     {
       "view": "White Maize",
@@ -244376,7 +244376,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "producerDeliveries",
-      "value": 2321763.0
+      "value": 2321869.0
     },
     {
       "view": "Total Maize",
@@ -244386,7 +244386,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "producerDeliveries",
-      "value": 4540789.0
+      "value": 4540895.0
     },
     {
       "view": "White Maize",
@@ -244466,7 +244466,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "totalSupply",
-      "value": 3542903.0
+      "value": 3543009.0
     },
     {
       "view": "Total Maize",
@@ -244476,7 +244476,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "totalSupply",
-      "value": 7591736.0
+      "value": 7591842.0
     },
     {
       "view": "White Maize",
@@ -244516,7 +244516,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "human",
-      "value": 351294.0
+      "value": 352772.0
     },
     {
       "view": "Yellow Maize",
@@ -244536,7 +244536,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "human",
-      "value": 408154.0
+      "value": 409632.0
     },
     {
       "view": "White Maize",
@@ -244546,7 +244546,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "animal",
-      "value": 101669.0
+      "value": 100191.0
     },
     {
       "view": "Yellow Maize",
@@ -244566,7 +244566,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "animal",
-      "value": 487828.0
+      "value": 486350.0
     },
     {
       "view": "White Maize",
@@ -244706,7 +244706,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "netDispatchesReceipts",
-      "value": -1810.0
+      "value": -1704.0
     },
     {
       "view": "Total Maize",
@@ -244716,7 +244716,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "netDispatchesReceipts",
-      "value": -206.0
+      "value": -100.0
     },
     {
       "view": "White Maize",
@@ -244766,7 +244766,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "localDemand",
-      "value": 445050.0
+      "value": 445156.0
     },
     {
       "view": "Total Maize",
@@ -244776,7 +244776,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "localDemand",
-      "value": 900592.0
+      "value": 900698.0
     },
     {
       "view": "White Maize",
@@ -245006,7 +245006,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "totalDemand",
-      "value": 711424.0
+      "value": 711530.0
     },
     {
       "view": "Total Maize",
@@ -245016,7 +245016,7 @@
       "calendarYear": 2026,
       "monthOrder": 2,
       "metric": "totalDemand",
-      "value": 1236599.0
+      "value": 1236705.0
     },
     {
       "view": "White Maize",
@@ -245146,7 +245146,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "producerDeliveries",
-      "value": 3971669.0
+      "value": 3972682.0
     },
     {
       "view": "Yellow Maize",
@@ -245166,7 +245166,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "producerDeliveries",
-      "value": 6237424.0
+      "value": 6238437.0
     },
     {
       "view": "White Maize",
@@ -245236,7 +245236,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "totalSupply",
-      "value": 7503289.0
+      "value": 7504302.0
     },
     {
       "view": "Yellow Maize",
@@ -245256,7 +245256,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "totalSupply",
-      "value": 12604508.0
+      "value": 12605521.0
     },
     {
       "view": "White Maize",
@@ -245266,7 +245266,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "processedLocalMarket",
-      "value": 508016.0
+      "value": 508008.0
     },
     {
       "view": "Yellow Maize",
@@ -245276,7 +245276,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "processedLocalMarket",
-      "value": 470189.0
+      "value": 469548.0
     },
     {
       "view": "Total Maize",
@@ -245286,7 +245286,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "processedLocalMarket",
-      "value": 978205.0
+      "value": 977556.0
     },
     {
       "view": "White Maize",
@@ -245296,7 +245296,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "human",
-      "value": 407807.0
+      "value": 409386.0
     },
     {
       "view": "Yellow Maize",
@@ -245316,7 +245316,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "human",
-      "value": 463217.0
+      "value": 464796.0
     },
     {
       "view": "White Maize",
@@ -245326,7 +245326,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "animal",
-      "value": 99525.0
+      "value": 97938.0
     },
     {
       "view": "Yellow Maize",
@@ -245336,7 +245336,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "animal",
-      "value": 412771.0
+      "value": 412727.0
     },
     {
       "view": "Total Maize",
@@ -245346,7 +245346,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "animal",
-      "value": 512296.0
+      "value": 510665.0
     },
     {
       "view": "White Maize",
@@ -245366,7 +245366,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "gristing",
-      "value": 2008.0
+      "value": 1411.0
     },
     {
       "view": "Total Maize",
@@ -245376,7 +245376,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "gristing",
-      "value": 2692.0
+      "value": 2095.0
     },
     {
       "view": "White Maize",
@@ -245456,7 +245456,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "releasedToEndConsumers",
-      "value": 1036.0
+      "value": 1025.0
     },
     {
       "view": "Total Maize",
@@ -245466,7 +245466,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "releasedToEndConsumers",
-      "value": 1063.0
+      "value": 1052.0
     },
     {
       "view": "White Maize",
@@ -245476,7 +245476,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "netDispatchesReceipts",
-      "value": -1765.0
+      "value": -1757.0
     },
     {
       "view": "Yellow Maize",
@@ -245486,7 +245486,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "netDispatchesReceipts",
-      "value": 989.0
+      "value": 1044.0
     },
     {
       "view": "Total Maize",
@@ -245496,7 +245496,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "netDispatchesReceipts",
-      "value": -776.0
+      "value": -713.0
     },
     {
       "view": "White Maize",
@@ -245546,7 +245546,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "localDemand",
-      "value": 472214.0
+      "value": 471617.0
     },
     {
       "view": "Total Maize",
@@ -245556,7 +245556,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "localDemand",
-      "value": 978774.0
+      "value": 978177.0
     },
     {
       "view": "White Maize",
@@ -245566,7 +245566,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "exports",
-      "value": 79431.0
+      "value": 80444.0
     },
     {
       "view": "Yellow Maize",
@@ -245586,7 +245586,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "exports",
-      "value": 279042.0
+      "value": 280055.0
     },
     {
       "view": "White Maize",
@@ -245686,7 +245686,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "wholeMaize",
-      "value": 59309.0
+      "value": 60322.0
     },
     {
       "view": "Yellow Maize",
@@ -245706,7 +245706,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "wholeMaize",
-      "value": 245108.0
+      "value": 246121.0
     },
     {
       "view": "White Maize",
@@ -245716,7 +245716,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "borderPosts",
-      "value": 59309.0
+      "value": 60322.0
     },
     {
       "view": "Yellow Maize",
@@ -245736,7 +245736,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "borderPosts",
-      "value": 95435.0
+      "value": 96448.0
     },
     {
       "view": "White Maize",
@@ -245776,7 +245776,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "totalDemand",
-      "value": 585991.0
+      "value": 587004.0
     },
     {
       "view": "Yellow Maize",
@@ -245786,7 +245786,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "totalDemand",
-      "value": 671825.0
+      "value": 671228.0
     },
     {
       "view": "Total Maize",
@@ -245796,7 +245796,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "totalDemand",
-      "value": 1257816.0
+      "value": 1258232.0
     },
     {
       "view": "White Maize",
@@ -245816,7 +245816,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "unutilizedClosingStock",
-      "value": 4429394.0
+      "value": 4429991.0
     },
     {
       "view": "Total Maize",
@@ -245826,7 +245826,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "unutilizedClosingStock",
-      "value": 11346692.0
+      "value": 11347289.0
     },
     {
       "view": "White Maize",
@@ -245876,7 +245876,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "processors",
-      "value": 381231.0
+      "value": 381828.0
     },
     {
       "view": "Total Maize",
@@ -245886,7 +245886,7 @@
       "calendarYear": 2026,
       "monthOrder": 3,
       "metric": "processors",
-      "value": 907166.0
+      "value": 907763.0
     },
     {
       "view": "White Maize",
@@ -245906,7 +245906,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "openingStock",
-      "value": 4429394.0
+      "value": 4429991.0
     },
     {
       "view": "Total Maize",
@@ -245916,7 +245916,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "openingStock",
-      "value": 11346692.0
+      "value": 11347289.0
     },
     {
       "view": "White Maize",
@@ -245936,7 +245936,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "producerDeliveries",
-      "value": 670856.0
+      "value": 670454.0
     },
     {
       "view": "Total Maize",
@@ -245946,7 +245946,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "producerDeliveries",
-      "value": 2375430.0
+      "value": 2375028.0
     },
     {
       "view": "White Maize",
@@ -246026,7 +246026,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "totalSupply",
-      "value": 5104512.0
+      "value": 5104707.0
     },
     {
       "view": "Total Maize",
@@ -246036,7 +246036,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "totalSupply",
-      "value": 13726384.0
+      "value": 13726579.0
     },
     {
       "view": "White Maize",
@@ -246046,7 +246046,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "processedLocalMarket",
-      "value": 479188.0
+      "value": 479163.0
     },
     {
       "view": "Yellow Maize",
@@ -246056,7 +246056,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "processedLocalMarket",
-      "value": 474423.0
+      "value": 474355.0
     },
     {
       "view": "Total Maize",
@@ -246066,7 +246066,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "processedLocalMarket",
-      "value": 953611.0
+      "value": 953518.0
     },
     {
       "view": "White Maize",
@@ -246076,7 +246076,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "human",
-      "value": 388963.0
+      "value": 390110.0
     },
     {
       "view": "Yellow Maize",
@@ -246096,7 +246096,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "human",
-      "value": 448488.0
+      "value": 449635.0
     },
     {
       "view": "White Maize",
@@ -246106,7 +246106,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "animal",
-      "value": 89589.0
+      "value": 88417.0
     },
     {
       "view": "Yellow Maize",
@@ -246116,7 +246116,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "animal",
-      "value": 413360.0
+      "value": 413292.0
     },
     {
       "view": "Total Maize",
@@ -246126,7 +246126,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "animal",
-      "value": 502949.0
+      "value": 501709.0
     },
     {
       "view": "White Maize",
@@ -246236,7 +246236,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "releasedToEndConsumers",
-      "value": 852.0
+      "value": 811.0
     },
     {
       "view": "Total Maize",
@@ -246246,7 +246246,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "releasedToEndConsumers",
-      "value": 884.0
+      "value": 843.0
     },
     {
       "view": "White Maize",
@@ -246256,7 +246256,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "netDispatchesReceipts",
-      "value": -1336.0
+      "value": -1311.0
     },
     {
       "view": "Yellow Maize",
@@ -246266,7 +246266,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "netDispatchesReceipts",
-      "value": -1302.0
+      "value": -1235.0
     },
     {
       "view": "Total Maize",
@@ -246276,7 +246276,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "netDispatchesReceipts",
-      "value": -2638.0
+      "value": -2546.0
     },
     {
       "view": "White Maize",
@@ -246326,7 +246326,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "localDemand",
-      "value": 473975.0
+      "value": 473933.0
     },
     {
       "view": "Total Maize",
@@ -246336,7 +246336,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "localDemand",
-      "value": 960036.0
+      "value": 959994.0
     },
     {
       "view": "White Maize",
@@ -246566,7 +246566,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "totalDemand",
-      "value": 609521.0
+      "value": 609479.0
     },
     {
       "view": "Total Maize",
@@ -246576,7 +246576,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "totalDemand",
-      "value": 1158999.0
+      "value": 1158957.0
     },
     {
       "view": "White Maize",
@@ -246596,7 +246596,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "unutilizedClosingStock",
-      "value": 4494991.0
+      "value": 4495228.0
     },
     {
       "view": "Total Maize",
@@ -246606,7 +246606,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "unutilizedClosingStock",
-      "value": 12567385.0
+      "value": 12567622.0
     },
     {
       "view": "White Maize",
@@ -246656,7 +246656,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "processors",
-      "value": 384228.0
+      "value": 384465.0
     },
     {
       "view": "Total Maize",
@@ -246666,7 +246666,7 @@
       "calendarYear": 2026,
       "monthOrder": 4,
       "metric": "processors",
-      "value": 915151.0
+      "value": 915388.0
     },
     {
       "view": "White Maize",
@@ -246686,7 +246686,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "openingStock",
-      "value": 4494991.0
+      "value": 4495228.0
     },
     {
       "view": "Total Maize",
@@ -246696,7 +246696,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "openingStock",
-      "value": 12567385.0
+      "value": 12567622.0
     },
     {
       "view": "White Maize",
@@ -246716,7 +246716,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "producerDeliveries",
-      "value": 213473.0
+      "value": 213111.0
     },
     {
       "view": "Total Maize",
@@ -246726,7 +246726,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "producerDeliveries",
-      "value": 564876.0
+      "value": 564514.0
     },
     {
       "view": "White Maize",
@@ -246806,7 +246806,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "totalSupply",
-      "value": 4736789.0
+      "value": 4736664.0
     },
     {
       "view": "Total Maize",
@@ -246816,7 +246816,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "totalSupply",
-      "value": 13171760.0
+      "value": 13171635.0
     },
     {
       "view": "White Maize",
@@ -246826,7 +246826,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "processedLocalMarket",
-      "value": 480082.0
+      "value": 480075.0
     },
     {
       "view": "Yellow Maize",
@@ -246836,7 +246836,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "processedLocalMarket",
-      "value": 509589.0
+      "value": 509540.0
     },
     {
       "view": "Total Maize",
@@ -246846,7 +246846,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "processedLocalMarket",
-      "value": 989671.0
+      "value": 989615.0
     },
     {
       "view": "White Maize",
@@ -246856,7 +246856,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "human",
-      "value": 392526.0
+      "value": 394201.0
     },
     {
       "view": "Yellow Maize",
@@ -246876,7 +246876,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "human",
-      "value": 451412.0
+      "value": 453087.0
     },
     {
       "view": "White Maize",
@@ -246886,7 +246886,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "animal",
-      "value": 86825.0
+      "value": 85143.0
     },
     {
       "view": "Yellow Maize",
@@ -246896,7 +246896,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "animal",
-      "value": 448808.0
+      "value": 448759.0
     },
     {
       "view": "Total Maize",
@@ -246906,7 +246906,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "animal",
-      "value": 535633.0
+      "value": 533902.0
     },
     {
       "view": "White Maize",
@@ -247016,7 +247016,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "releasedToEndConsumers",
-      "value": 883.0
+      "value": 840.0
     },
     {
       "view": "Total Maize",
@@ -247026,7 +247026,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "releasedToEndConsumers",
-      "value": 898.0
+      "value": 855.0
     },
     {
       "view": "White Maize",
@@ -247036,7 +247036,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "netDispatchesReceipts",
-      "value": 950.0
+      "value": 957.0
     },
     {
       "view": "Yellow Maize",
@@ -247046,7 +247046,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "netDispatchesReceipts",
-      "value": -748.0
+      "value": -540.0
     },
     {
       "view": "Total Maize",
@@ -247056,7 +247056,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "netDispatchesReceipts",
-      "value": 202.0
+      "value": 417.0
     },
     {
       "view": "White Maize",
@@ -247076,7 +247076,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "deficit",
-      "value": 627.0
+      "value": 864.0
     },
     {
       "view": "Total Maize",
@@ -247086,7 +247086,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "deficit",
-      "value": 627.0
+      "value": 864.0
     },
     {
       "view": "White Maize",
@@ -247106,7 +247106,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "localDemand",
-      "value": 510353.0
+      "value": 510706.0
     },
     {
       "view": "Total Maize",
@@ -247116,7 +247116,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "localDemand",
-      "value": 991400.0
+      "value": 991753.0
     },
     {
       "view": "White Maize",
@@ -247346,7 +247346,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "totalDemand",
-      "value": 566908.0
+      "value": 567261.0
     },
     {
       "view": "Total Maize",
@@ -247356,7 +247356,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "totalDemand",
-      "value": 1119161.0
+      "value": 1119514.0
     },
     {
       "view": "White Maize",
@@ -247376,7 +247376,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "unutilizedClosingStock",
-      "value": 4169881.0
+      "value": 4169403.0
     },
     {
       "view": "Total Maize",
@@ -247386,7 +247386,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "unutilizedClosingStock",
-      "value": 12052599.0
+      "value": 12052121.0
     },
     {
       "view": "White Maize",
@@ -247436,7 +247436,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "processors",
-      "value": 351021.0
+      "value": 350543.0
     },
     {
       "view": "Total Maize",
@@ -247446,7 +247446,7 @@
       "calendarYear": 2026,
       "monthOrder": 5,
       "metric": "processors",
-      "value": 830992.0
+      "value": 830514.0
     },
     {
       "view": "White Maize",
@@ -247466,7 +247466,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "openingStock",
-      "value": 4169881.0
+      "value": 4169403.0
     },
     {
       "view": "Total Maize",
@@ -247476,7 +247476,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "openingStock",
-      "value": 12052599.0
+      "value": 12052121.0
     },
     {
       "view": "White Maize",
@@ -247486,7 +247486,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "producerDeliveries",
-      "value": 225360.0
+      "value": 227031.0
     },
     {
       "view": "Yellow Maize",
@@ -247496,7 +247496,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "producerDeliveries",
-      "value": 135588.0
+      "value": 137691.0
     },
     {
       "view": "Total Maize",
@@ -247506,7 +247506,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "producerDeliveries",
-      "value": 360948.0
+      "value": 364722.0
     },
     {
       "view": "White Maize",
@@ -247576,7 +247576,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "totalSupply",
-      "value": 8111039.0
+      "value": 8112710.0
     },
     {
       "view": "Yellow Maize",
@@ -247586,7 +247586,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "totalSupply",
-      "value": 4357547.0
+      "value": 4359172.0
     },
     {
       "view": "Total Maize",
@@ -247596,7 +247596,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "totalSupply",
-      "value": 12468586.0
+      "value": 12471882.0
     },
     {
       "view": "White Maize",
@@ -247606,7 +247606,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "processedLocalMarket",
-      "value": 509015.0
+      "value": 507425.0
     },
     {
       "view": "Yellow Maize",
@@ -247616,7 +247616,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "processedLocalMarket",
-      "value": 543595.0
+      "value": 545102.0
     },
     {
       "view": "Total Maize",
@@ -247626,7 +247626,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "processedLocalMarket",
-      "value": 1052610.0
+      "value": 1052527.0
     },
     {
       "view": "White Maize",
@@ -247636,7 +247636,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "human",
-      "value": 426353.0
+      "value": 426730.0
     },
     {
       "view": "Yellow Maize",
@@ -247646,7 +247646,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "human",
-      "value": 61430.0
+      "value": 61467.0
     },
     {
       "view": "Total Maize",
@@ -247656,7 +247656,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "human",
-      "value": 487783.0
+      "value": 488197.0
     },
     {
       "view": "White Maize",
@@ -247666,7 +247666,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "animal",
-      "value": 81869.0
+      "value": 79902.0
     },
     {
       "view": "Yellow Maize",
@@ -247676,7 +247676,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "animal",
-      "value": 480369.0
+      "value": 481839.0
     },
     {
       "view": "Total Maize",
@@ -247686,7 +247686,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "animal",
-      "value": 562238.0
+      "value": 561741.0
     },
     {
       "view": "White Maize",
@@ -247816,7 +247816,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "netDispatchesReceipts",
-      "value": 2.0
+      "value": -63.0
     },
     {
       "view": "Yellow Maize",
@@ -247826,7 +247826,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "netDispatchesReceipts",
-      "value": 2374.0
+      "value": 18.0
     },
     {
       "view": "Total Maize",
@@ -247836,7 +247836,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "netDispatchesReceipts",
-      "value": 2376.0
+      "value": -45.0
     },
     {
       "view": "White Maize",
@@ -247876,7 +247876,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "localDemand",
-      "value": 509038.0
+      "value": 507383.0
     },
     {
       "view": "Yellow Maize",
@@ -247886,7 +247886,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "localDemand",
-      "value": 546955.0
+      "value": 546106.0
     },
     {
       "view": "Total Maize",
@@ -247896,7 +247896,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "localDemand",
-      "value": 1055993.0
+      "value": 1053489.0
     },
     {
       "view": "White Maize",
@@ -247906,7 +247906,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "exports",
-      "value": 125838.0
+      "value": 126454.0
     },
     {
       "view": "Yellow Maize",
@@ -247916,7 +247916,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "exports",
-      "value": 49239.0
+      "value": 48700.0
     },
     {
       "view": "Total Maize",
@@ -247926,7 +247926,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "exports",
-      "value": 175077.0
+      "value": 175154.0
     },
     {
       "view": "White Maize",
@@ -247936,7 +247936,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "products",
-      "value": 12316.0
+      "value": 11964.0
     },
     {
       "view": "Yellow Maize",
@@ -247946,7 +247946,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "products",
-      "value": 8994.0
+      "value": 8455.0
     },
     {
       "view": "Total Maize",
@@ -247956,7 +247956,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "products",
-      "value": 21310.0
+      "value": 20419.0
     },
     {
       "view": "White Maize",
@@ -247966,7 +247966,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "africanCountries",
-      "value": 12315.0
+      "value": 11963.0
     },
     {
       "view": "Yellow Maize",
@@ -247976,7 +247976,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "africanCountries",
-      "value": 6385.0
+      "value": 5846.0
     },
     {
       "view": "Total Maize",
@@ -247986,7 +247986,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "africanCountries",
-      "value": 18700.0
+      "value": 17809.0
     },
     {
       "view": "White Maize",
@@ -248026,7 +248026,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "wholeMaize",
-      "value": 113522.0
+      "value": 114490.0
     },
     {
       "view": "Yellow Maize",
@@ -248046,7 +248046,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "wholeMaize",
-      "value": 153767.0
+      "value": 154735.0
     },
     {
       "view": "White Maize",
@@ -248056,7 +248056,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "borderPosts",
-      "value": 113522.0
+      "value": 114490.0
     },
     {
       "view": "Yellow Maize",
@@ -248076,7 +248076,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "borderPosts",
-      "value": 152901.0
+      "value": 153869.0
     },
     {
       "view": "White Maize",
@@ -248116,7 +248116,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "totalDemand",
-      "value": 634876.0
+      "value": 633837.0
     },
     {
       "view": "Yellow Maize",
@@ -248126,7 +248126,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "totalDemand",
-      "value": 596194.0
+      "value": 594806.0
     },
     {
       "view": "Total Maize",
@@ -248136,7 +248136,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "totalDemand",
-      "value": 1231070.0
+      "value": 1228643.0
     },
     {
       "view": "White Maize",
@@ -248146,7 +248146,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "unutilizedClosingStock",
-      "value": 7476163.0
+      "value": 7478873.0
     },
     {
       "view": "Yellow Maize",
@@ -248156,7 +248156,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "unutilizedClosingStock",
-      "value": 3761353.0
+      "value": 3764366.0
     },
     {
       "view": "Total Maize",
@@ -248166,7 +248166,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "unutilizedClosingStock",
-      "value": 11237516.0
+      "value": 11243239.0
     },
     {
       "view": "White Maize",
@@ -248206,7 +248206,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "processors",
-      "value": 459970.0
+      "value": 462680.0
     },
     {
       "view": "Yellow Maize",
@@ -248216,7 +248216,7 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "processors",
-      "value": 364233.0
+      "value": 367246.0
     },
     {
       "view": "Total Maize",
@@ -248226,7 +248226,787 @@
       "calendarYear": 2026,
       "monthOrder": 6,
       "metric": "processors",
-      "value": 824203.0
+      "value": 829926.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "openingStock",
+      "value": 7478873.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "openingStock",
+      "value": 3764366.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "openingStock",
+      "value": 11243239.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "producerDeliveries",
+      "value": 119396.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "producerDeliveries",
+      "value": 123418.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "producerDeliveries",
+      "value": 242814.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "imports",
+      "value": 0.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "imports",
+      "value": 11195.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "imports",
+      "value": 11195.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "surplus",
+      "value": 0.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "surplus",
+      "value": 0.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "surplus",
+      "value": 0.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "totalSupply",
+      "value": 7598269.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "totalSupply",
+      "value": 3898979.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "totalSupply",
+      "value": 11497248.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "processedLocalMarket",
+      "value": 441155.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "processedLocalMarket",
+      "value": 542633.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "processedLocalMarket",
+      "value": 983788.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "human",
+      "value": 363353.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "human",
+      "value": 50761.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "human",
+      "value": 414114.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "animal",
+      "value": 77241.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "animal",
+      "value": 490111.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "animal",
+      "value": 567352.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "gristing",
+      "value": 561.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "gristing",
+      "value": 1761.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "gristing",
+      "value": 2322.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "bioFuel",
+      "value": 0.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "bioFuel",
+      "value": 0.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "bioFuel",
+      "value": 0.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "withdrawnByProducers",
+      "value": 22.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "withdrawnByProducers",
+      "value": 1205.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "withdrawnByProducers",
+      "value": 1227.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "releasedToEndConsumers",
+      "value": 0.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "releasedToEndConsumers",
+      "value": 1063.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "releasedToEndConsumers",
+      "value": 1063.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "netDispatchesReceipts",
+      "value": -127.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "netDispatchesReceipts",
+      "value": 3954.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "netDispatchesReceipts",
+      "value": 3827.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "deficit",
+      "value": 2444.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "deficit",
+      "value": 226.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "deficit",
+      "value": 2670.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "localDemand",
+      "value": 443494.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "localDemand",
+      "value": 549081.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "localDemand",
+      "value": 992575.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "exports",
+      "value": 128263.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "exports",
+      "value": 48134.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "exports",
+      "value": 176397.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "products",
+      "value": 10532.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "products",
+      "value": 7887.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "products",
+      "value": 18419.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "africanCountries",
+      "value": 10532.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "africanCountries",
+      "value": 5252.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "africanCountries",
+      "value": 15784.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "otherCountries",
+      "value": 0.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "otherCountries",
+      "value": 2635.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "otherCountries",
+      "value": 2635.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "wholeMaize",
+      "value": 117731.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "wholeMaize",
+      "value": 40247.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "wholeMaize",
+      "value": 157978.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "borderPosts",
+      "value": 117731.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "borderPosts",
+      "value": 38761.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "borderPosts",
+      "value": 156492.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "harbours",
+      "value": 0.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "harbours",
+      "value": 1486.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "harbours",
+      "value": 1486.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "totalDemand",
+      "value": 571757.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "totalDemand",
+      "value": 597215.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "totalDemand",
+      "value": 1168972.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "unutilizedClosingStock",
+      "value": 7026512.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "unutilizedClosingStock",
+      "value": 3301764.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "unutilizedClosingStock",
+      "value": 10328276.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "storersAndTraders",
+      "value": 6592049.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "storersAndTraders",
+      "value": 2945692.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "storersAndTraders",
+      "value": 9537741.0
+    },
+    {
+      "view": "White Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "processors",
+      "value": 434463.0
+    },
+    {
+      "view": "Yellow Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "processors",
+      "value": 356072.0
+    },
+    {
+      "view": "Total Maize",
+      "marketingYear": "2026/27",
+      "status": "Final",
+      "month": "Nov",
+      "calendarYear": 2026,
+      "monthOrder": 7,
+      "metric": "processors",
+      "value": 790535.0
     }
   ]
 }
